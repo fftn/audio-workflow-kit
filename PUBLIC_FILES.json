@@ -7,6 +7,7 @@
     "VALIDATION.json",
     "config/runtime.example.toml",
     "docs/公开内容范围.md",
+    "docs/文本处理降耗与升级验证.md",
     "docs/方案与模型分工.md",
     "docs/计算量与实测边界.md",
     "docs/质量与话题无关分类.md",
@@ -27,6 +28,7 @@
     "skills/audio-transcribe/scripts/diarize.py",
     "skills/transcript-report-classify/SKILL.md",
     "skills/transcript-report-classify/agents/openai.yaml",
+    "skills/transcript-report-classify/references/efficient-reporting.md",
     "skills/transcript-report-classify/references/reporting.md",
     "tools/audit_public_bundle.py",
     "tools/estimate_compute.py"

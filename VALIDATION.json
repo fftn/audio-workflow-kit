@@ -1,7 +1,7 @@
 {
   "status": "passed",
   "prepared_on": "2026-10-04",
-  "public_file_count": 29,
+  "public_file_count": 31,
   "skills_format_validation": {
     "skills": 4,
     "passed": 4
@@ -29,5 +29,18 @@
   },
   "full_gpu_inference_rerun": false,
   "controlled_accuracy_comparison_available": false,
-  "review_limit": "Pattern scans are not a general guarantee of semantic anonymity; these rewritten files were individually reviewed for the stated public scope."
+  "review_limit": "Pattern scans are not a general guarantee of semantic anonymity; these rewritten files were individually reviewed for the stated public scope.",
+  "updated_on": "2026-12-12",
+  "current_update": {
+    "scope": "generic_skill_and_documentation_only",
+    "private_benchmark_results": "rounded_aggregate_metrics_and_content_independent_observations_only",
+    "all_allowlisted_files_reviewed": true,
+    "private_marker_scan_passed": true,
+    "local_links_valid": true,
+    "skill_formats_passed": 4,
+    "public_helper_code_changed": false,
+    "private_audio_text_glossary_reports_prompts_logs_copied": false,
+    "source_filenames_dates_hashes_or_chat_ids_published": false,
+    "cost_and_cache_caveats_present": true
+  }
 }
